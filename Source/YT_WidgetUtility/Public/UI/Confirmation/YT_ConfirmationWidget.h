@@ -29,7 +29,7 @@ public:
 // Events and Delegates //
 //////////////////////////
 public:
-    /** Called after SetupConfirmation; populate buttons from Config here. */
+    /** Called after SetupConfirmation. Populate buttons from Config here. */
     UFUNCTION(BlueprintImplementableEvent, Category = "YT Helpers|Confirmation")
     void OnConfirmationSetup(const FYT_ConfirmationConfig& Config);
 

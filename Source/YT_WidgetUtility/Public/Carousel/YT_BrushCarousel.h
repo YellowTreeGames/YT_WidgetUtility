@@ -74,11 +74,11 @@ public:
 	void SetSlides(const TArray<FSlateBrush>& InSlides);
 
 protected:
-	/** Bound to NextButton's OnClicked; forwards to Next. */
+	/** Bound to NextButton's OnClicked. Forwards to Next. */
 	UFUNCTION()
 	void HandleNextClicked();
 
-	/** Bound to PrevButton's OnClicked; forwards to Previous. */
+	/** Bound to PrevButton's OnClicked. Forwards to Previous. */
 	UFUNCTION()
 	void HandlePrevClicked();
 

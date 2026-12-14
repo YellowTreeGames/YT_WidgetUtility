@@ -9,7 +9,7 @@ class UTextBlock;
 /**
  * Base CommonUI button for YT_WidgetUtility plugin
  * Subclass in Blueprint to build the visual tree (background, optional ButtonLabel text block)
- * and assign a UCommonButtonStyle to Style; reuse the same class/subclass across buttons rather
+ * and assign a UCommonButtonStyle to Style. Reuse the same class/subclass across buttons rather
  * than authoring styling per instance.
  */
 UCLASS()
@@ -30,7 +30,7 @@ protected:
 // Components //
 ////////////////
 protected:
-	/** Optional text label; SetButtonText no-ops if the Blueprint doesn't bind this. */
+	/** Optional text label. SetButtonText no-ops if the Blueprint doesn't bind this. */
 	UPROPERTY(BlueprintReadOnly, Category = "Button", meta = (BindWidgetOptional))
 	TObjectPtr<UTextBlock> ButtonLabel;
 

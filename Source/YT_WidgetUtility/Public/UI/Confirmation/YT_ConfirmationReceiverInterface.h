@@ -23,7 +23,7 @@ class YT_WIDGETUTILITY_API IYT_ConfirmationReceiverInterface
 //////////////////////////
 public:
     /** Called when the user selects an option in a confirmation dialog.
-     *  @param ContextToken  Identifies which dialog this result belongs to; set by the caller in FYT_ConfirmationConfig.
+     *  @param ContextToken  Identifies which dialog this result belongs to. Set by the caller in FYT_ConfirmationConfig.
      *  @param ChoiceId      The OptionId of the chosen FYT_ConfirmationOption.
      */
     UFUNCTION(BlueprintNativeEvent, BlueprintCallable, Category = "YT Helpers|Confirmation")

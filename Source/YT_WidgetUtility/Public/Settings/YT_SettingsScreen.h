@@ -10,7 +10,7 @@ class UYT_ButtonBase;
  * Top-level settings screen hosting any number of UYT_SettingsContainer tabs found in its own
  * widget tree. Save applies every container it finds then saves once, so adding a tab means
  * dropping another UYT_SettingsContainer into the tree - no new properties on this class.
- * Activatable so CommonUI/CommonInput route gamepad focus and back-action to it; bIsBackHandler
+ * Activatable so CommonUI/CommonInput route gamepad focus and back-action to it. bIsBackHandler
  * defaults on so a gamepad Back action closes the screen the same way the Back button does.
  */
 UCLASS(Blueprintable, BlueprintType)
@@ -48,11 +48,11 @@ public:
 	void RequestClose();
 
 protected:
-	/** Optional Apply button; if bound, clicking it calls RequestSave. */
+	/** Optional Apply button. If bound, clicking it calls RequestSave. */
 	UPROPERTY(BlueprintReadOnly, Category = "Settings", meta = (BindWidgetOptional))
 	TObjectPtr<UYT_ButtonBase> ApplyButton;
 
-	/** Optional Back button; if bound, clicking it calls RequestClose. */
+	/** Optional Back button. If bound, clicking it calls RequestClose. */
 	UPROPERTY(BlueprintReadOnly, Category = "Settings", meta = (BindWidgetOptional))
 	TObjectPtr<UYT_ButtonBase> BackButton;
 
