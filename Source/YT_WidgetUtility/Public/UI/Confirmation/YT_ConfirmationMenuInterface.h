@@ -2,8 +2,10 @@
 
 #include "CoreMinimal.h"
 #include "UObject/Interface.h"
+
 #include "UI/Confirmation/YT_ConfirmationReceiverInterface.h"
 #include "UI/Confirmation/YT_ConfirmationTypes.h"
+
 #include "YT_ConfirmationMenuInterface.generated.h"
 
 /**

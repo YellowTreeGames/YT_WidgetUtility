@@ -1,8 +1,9 @@
 #include "Settings/YT_SettingWidget_Checkbox.h"
+
+#include "GameUserSettings/Definitions/YT_SettingDef_Bool.h"
 #include "YT_WidgetUtilityLogging.h"
 
 #include "Components/CheckBox.h"
-#include "GameUserSettings/Definitions/YT_SettingDef_Bool.h"
 
 void UYT_SettingWidget_Checkbox::NativeConstruct()
 {

@@ -2,7 +2,9 @@
 
 #include "CoreMinimal.h"
 #include "UObject/Object.h"
+
 #include "MessageQueueTypes.h"
+
 #include "MessageQueueManager.generated.h"
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FMessageFocusEvent, const FMessageQueueMessage&, Message);

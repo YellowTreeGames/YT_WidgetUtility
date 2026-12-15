@@ -1,9 +1,10 @@
 #include "Settings/YT_SettingWidget_Audio.h"
+
+#include "GameUserSettings/Definitions/YT_SettingDef_Numeric.h"
 #include "YT_WidgetUtilityLogging.h"
 
 #include "AudioSlider.h"
 #include "Components/TextBlock.h"
-#include "GameUserSettings/Definitions/YT_SettingDef_Numeric.h"
 
 void UYT_SettingWidget_Audio::NativeConstruct()
 {

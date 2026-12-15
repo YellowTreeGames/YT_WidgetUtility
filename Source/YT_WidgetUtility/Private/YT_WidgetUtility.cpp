@@ -1,4 +1,5 @@
 #include "YT_WidgetUtility.h"
+
 #include "YT_WidgetUtilityLogging.h"
 
 #define LOCTEXT_NAMESPACE "FYT_WidgetUtilityModule"

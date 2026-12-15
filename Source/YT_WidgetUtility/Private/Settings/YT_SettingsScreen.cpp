@@ -1,10 +1,11 @@
 #include "Settings/YT_SettingsScreen.h"
-#include "YT_WidgetUtilityLogging.h"
 
-#include "Blueprint/WidgetTree.h"
 #include "GameUserSettings/YT_GameUserSettings.h"
 #include "Settings/YT_SettingsContainer.h"
 #include "UI/Button/YT_ButtonBase.h"
+#include "YT_WidgetUtilityLogging.h"
+
+#include "Blueprint/WidgetTree.h"
 
 UYT_SettingsScreen::UYT_SettingsScreen(const FObjectInitializer& ObjectInitializer)
 	: Super(ObjectInitializer)

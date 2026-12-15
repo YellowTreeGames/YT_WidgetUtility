@@ -2,6 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "CommonButtonBase.h"
+
 #include "YT_ButtonBase.generated.h"
 
 class UTextBlock;

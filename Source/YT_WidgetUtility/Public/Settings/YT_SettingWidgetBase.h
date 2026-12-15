@@ -2,7 +2,9 @@
 
 #include "CoreMinimal.h"
 #include "Blueprint/UserWidget.h"
+
 #include "GameUserSettings/Definitions/YT_SettingDefinition.h"
+
 #include "YT_SettingWidgetBase.generated.h"
 
 class UTextBlock;

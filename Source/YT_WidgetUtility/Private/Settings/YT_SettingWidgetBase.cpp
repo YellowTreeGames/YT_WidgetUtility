@@ -1,8 +1,9 @@
 #include "Settings/YT_SettingWidgetBase.h"
+
+#include "GameUserSettings/YT_GameUserSettings.h"
 #include "YT_WidgetUtilityLogging.h"
 
 #include "Components/TextBlock.h"
-#include "GameUserSettings/YT_GameUserSettings.h"
 
 void UYT_SettingWidgetBase::NativeConstruct()
 {

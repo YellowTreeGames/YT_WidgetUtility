@@ -2,7 +2,9 @@
 
 #include "CoreMinimal.h"
 #include "Blueprint/UserWidget.h"
+
 #include "MessageQueueTypes.h"
+
 #include "YT_MessageQueueWidget.generated.h"
 
 class UYT_MessageQueueMessageWidget;

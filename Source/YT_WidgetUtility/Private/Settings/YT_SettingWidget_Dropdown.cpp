@@ -1,8 +1,9 @@
 #include "Settings/YT_SettingWidget_Dropdown.h"
+
+#include "GameUserSettings/Definitions/YT_SettingDef_Categorical.h"
 #include "YT_WidgetUtilityLogging.h"
 
 #include "Components/ComboBoxString.h"
-#include "GameUserSettings/Definitions/YT_SettingDef_Categorical.h"
 
 void UYT_SettingWidget_Dropdown::NativeConstruct()
 {

@@ -2,6 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "UObject/Interface.h"
+
 #include "YT_ConfirmationReceiverInterface.generated.h"
 
 /**

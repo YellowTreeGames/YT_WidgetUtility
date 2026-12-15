@@ -3,7 +3,9 @@
 #pragma once
 
 #include "Blueprint/UserWidget.h"
+
 #include "Styling/SlateBrush.h"
+
 #include "YT_BrushCarousel.generated.h"
 
 class UButton;

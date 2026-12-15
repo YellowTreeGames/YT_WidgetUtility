@@ -1,7 +1,9 @@
 #include "MessageQueue/YT_MessageQueueWidget.h"
-#include "MessageQueue/YT_MessageQueueMessageWidget.h"
+
 #include "MessageQueue/MessageQueueManager.h"
+#include "MessageQueue/YT_MessageQueueMessageWidget.h"
 #include "YT_WidgetUtilityLogging.h"
+
 #include "Components/PanelWidget.h"
 
 UYT_MessageQueueWidget::UYT_MessageQueueWidget(const FObjectInitializer& ObjectInitializer)

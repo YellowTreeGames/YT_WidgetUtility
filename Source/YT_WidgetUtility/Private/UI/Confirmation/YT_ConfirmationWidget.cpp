@@ -1,4 +1,5 @@
 #include "UI/Confirmation/YT_ConfirmationWidget.h"
+
 #include "YT_WidgetUtilityLogging.h"
 
 // CORE

@@ -1,6 +1,7 @@
 // Copyright Epic Games, Inc. All Rights Reserved.
 
 #include "Carousel/YT_BrushCarousel.h"
+
 #include "YT_WidgetUtilityLogging.h"
 
 #include "Components/Button.h"

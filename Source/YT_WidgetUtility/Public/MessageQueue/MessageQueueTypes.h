@@ -1,6 +1,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+
 #include "MessageQueueTypes.generated.h"
 
 USTRUCT(BlueprintType, Blueprintable)

@@ -1,7 +1,9 @@
 #include "MessageQueue/MessageQueueManager.h"
-#include "TimerManager.h"
+
 #include "YT_WidgetUtilityLogging.h"
+
 #include "Engine/World.h"
+#include "TimerManager.h"
 
 UMessageQueueManager::UMessageQueueManager()
 	: MessageFocusDuration(3.0f)

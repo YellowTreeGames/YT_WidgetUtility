@@ -2,9 +2,11 @@
 
 #include "CoreMinimal.h"
 #include "Blueprint/UserWidget.h"
+
 #include "UI/Confirmation/YT_ConfirmationMenuInterface.h"
 #include "UI/Confirmation/YT_ConfirmationReceiverInterface.h"
 #include "UI/Confirmation/YT_ConfirmationTypes.h"
+
 #include "YT_ConfirmationWidget.generated.h"
 
 /**

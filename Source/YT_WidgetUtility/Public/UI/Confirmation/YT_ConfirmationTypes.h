@@ -1,6 +1,7 @@
 #pragma once
 
 #include "CoreMinimal.h"
+
 #include "YT_ConfirmationTypes.generated.h"
 
 /** A single selectable option in a confirmation dialog. */

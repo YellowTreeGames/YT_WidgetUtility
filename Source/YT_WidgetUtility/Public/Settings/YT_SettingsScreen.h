@@ -2,6 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "CommonActivatableWidget.h"
+
 #include "YT_SettingsScreen.generated.h"
 
 class UYT_ButtonBase;

@@ -1,7 +1,9 @@
 #pragma once
 
 #include "CoreMinimal.h"
+
 #include "Settings/YT_SettingWidgetBase.h"
+
 #include "YT_SettingWidget_Slider.generated.h"
 
 class USlider;

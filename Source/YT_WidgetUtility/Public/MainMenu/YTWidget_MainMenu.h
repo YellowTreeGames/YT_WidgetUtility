@@ -2,6 +2,7 @@
 
 #include "CoreMinimal.h"
 #include "CommonActivatableWidget.h"
+
 #include "YTWidget_MainMenu.generated.h"
 
 class UCommonActivatableWidgetSwitcher;

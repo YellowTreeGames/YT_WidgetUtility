@@ -1,8 +1,9 @@
 #include "Settings/YT_SettingsContainer.h"
+
+#include "Settings/YT_SettingWidgetBase.h"
 #include "YT_WidgetUtilityLogging.h"
 
 #include "Blueprint/WidgetTree.h"
-#include "Settings/YT_SettingWidgetBase.h"
 
 UYT_SettingsContainer::UYT_SettingsContainer(const FObjectInitializer& ObjectInitializer)
 	: Super(ObjectInitializer)

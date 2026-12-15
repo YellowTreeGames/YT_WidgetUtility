@@ -1,9 +1,10 @@
 #include "Settings/YT_SettingWidget_Slider.h"
+
+#include "GameUserSettings/Definitions/YT_SettingDef_Numeric.h"
 #include "YT_WidgetUtilityLogging.h"
 
 #include "Components/Slider.h"
 #include "Components/TextBlock.h"
-#include "GameUserSettings/Definitions/YT_SettingDef_Numeric.h"
 
 void UYT_SettingWidget_Slider::NativeConstruct()
 {
