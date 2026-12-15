@@ -25,6 +25,12 @@ class YT_WIDGETUTILITY_API UYT_ConfirmationWidget : public UUserWidget, public I
 public:
     UYT_ConfirmationWidget(const FObjectInitializer& ObjectInitializer);
 
+////////////////
+// Interfaces //
+////////////////
+public:
+    virtual void SetupConfirmation_Implementation(const FYT_ConfirmationConfig& Config, const TScriptInterface<IYT_ConfirmationReceiverInterface>& Receiver) override;
+
 //////////////////////////
 // Events and Delegates //
 //////////////////////////
@@ -52,10 +58,4 @@ private:
     /** Object notified when a choice is made. */
     UPROPERTY()
     TScriptInterface<IYT_ConfirmationReceiverInterface> ActiveReceiver;
-
-////////////////
-// Interfaces //
-////////////////
-public:
-    virtual void SetupConfirmation_Implementation(const FYT_ConfirmationConfig& Config, const TScriptInterface<IYT_ConfirmationReceiverInterface>& Receiver) override;
 };

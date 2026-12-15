@@ -9,6 +9,18 @@ UYT_ConfirmationWidget::UYT_ConfirmationWidget(const FObjectInitializer& ObjectI
 {
 }
 
+// INTERFACES
+
+void UYT_ConfirmationWidget::SetupConfirmation_Implementation(const FYT_ConfirmationConfig& Config, const TScriptInterface<IYT_ConfirmationReceiverInterface>& Receiver)
+{
+    ActiveContextToken = Config.ContextToken;
+    ActiveReceiver = Receiver;
+
+    UE_LOG(LogYT_WidgetUtility, Verbose, TEXT("SetupConfirmation: Context='%s' Options=%d"), *Config.ContextToken.ToString(), Config.Options.Num());
+
+    OnConfirmationSetup(Config);
+}
+
 // METHODS
 
 void UYT_ConfirmationWidget::HandleChoice(FName ChoiceId)
@@ -25,16 +37,4 @@ void UYT_ConfirmationWidget::HandleChoice(FName ChoiceId)
     }
 
     RemoveFromParent();
-}
-
-// INTERFACES
-
-void UYT_ConfirmationWidget::SetupConfirmation_Implementation(const FYT_ConfirmationConfig& Config, const TScriptInterface<IYT_ConfirmationReceiverInterface>& Receiver)
-{
-    ActiveContextToken = Config.ContextToken;
-    ActiveReceiver = Receiver;
-
-    UE_LOG(LogYT_WidgetUtility, Verbose, TEXT("SetupConfirmation: Context='%s' Options=%d"), *Config.ContextToken.ToString(), Config.Options.Num());
-
-    OnConfirmationSetup(Config);
 }
