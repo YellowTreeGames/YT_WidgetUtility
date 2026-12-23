@@ -9,11 +9,7 @@ class UCommonActivatableWidgetSwitcher;
 class UYT_ButtonBase;
 class UYT_SettingsScreen;
 
-/**
- * Main menu widget for YT_WidgetUtility plugin
- * Provides a basic main menu interface with exit functionality.
- * Activatable so CommonUI/CommonInput route gamepad focus and back-action to it.
- */
+/** Activatable, so CommonUI routes gamepad focus and back to it. */
 UCLASS(BlueprintType, Blueprintable)
 class YT_WIDGETUTILITY_API UYTWidget_MainMenu : public UCommonActivatableWidget
 {
@@ -28,7 +24,7 @@ public:
 protected:
 	virtual void NativeConstruct() override;
 
-	/** Optional switcher hosting a pushed sub-screen (e.g. Settings) over this menu's own buttons. Index 0 is this menu's base content. */
+	/** Hosts sub-screens such as Settings. Index 0 is the menu itself. */
 	UPROPERTY(BlueprintReadOnly, Category = "Main Menu", meta = (BindWidgetOptional))
 	TObjectPtr<UCommonActivatableWidgetSwitcher> ScreenSwitcher;
 
@@ -36,10 +32,8 @@ protected:
 // Events & Delegates //
 ////////////////////////
 public:
-	/** Event triggered when exit is requested from the main menu */
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE(FOnExitRequested);
 
-	/** BlueprintAssignable event for Exit Requested */
 	UPROPERTY(BlueprintAssignable, Category = "Main Menu|Events")
 	FOnExitRequested OnExitRequested;
 
@@ -47,7 +41,6 @@ public:
 // Methods //
 /////////////
 public:
-	/** Request exit from the main menu */
 	UFUNCTION(BlueprintCallable, Category = "Main Menu")
 	void RequestExit();
 

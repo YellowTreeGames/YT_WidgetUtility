@@ -8,11 +8,7 @@
 
 #include "YT_ConfirmationMenuInterface.generated.h"
 
-/**
- * Implemented by any widget that can serve as a confirmation dialog.
- * Enforces no base class — implement on any widget hierarchy.
- * UYT_ConfirmationWidget provides a ready-made base for projects without their own widget hierarchy.
- */
+/** Implement on any widget used as a confirmation dialog. UYT_ConfirmationWidget is a ready base. */
 UINTERFACE(Blueprintable, MinimalAPI)
 class UYT_ConfirmationMenuInterface : public UInterface
 {
@@ -27,10 +23,7 @@ class YT_WIDGETUTILITY_API IYT_ConfirmationMenuInterface
 // Methods //
 /////////////
 public:
-    /** Configure the dialog with display data and the object to notify on choice.
-     *  Implementations should store the receiver and call ReceiveConfirmationResult
-     *  when a choice is made, then remove themselves from the viewport.
-     */
+    /** Store the receiver, call ReceiveConfirmationResult on a choice, then remove the widget. */
     UFUNCTION(BlueprintNativeEvent, BlueprintCallable, Category = "YT Helpers|Confirmation")
     void SetupConfirmation(const FYT_ConfirmationConfig& Config, const TScriptInterface<IYT_ConfirmationReceiverInterface>& Receiver);
 };

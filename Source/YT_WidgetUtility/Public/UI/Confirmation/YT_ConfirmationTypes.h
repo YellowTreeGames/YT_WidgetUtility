@@ -4,13 +4,11 @@
 
 #include "YT_ConfirmationTypes.generated.h"
 
-/** A single selectable option in a confirmation dialog. */
 USTRUCT(BlueprintType)
 struct YT_WIDGETUTILITY_API FYT_ConfirmationOption
 {
     GENERATED_BODY()
 
-    /** Display label shown on the button. */
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "YT Helpers|Confirmation")
     FText Label;
 
@@ -25,7 +23,6 @@ struct YT_WIDGETUTILITY_API FYT_ConfirmationConfig
 {
     GENERATED_BODY()
 
-    /** Body text describing the choice being made. */
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "YT Helpers|Confirmation")
     FText Body;
 
@@ -37,7 +34,6 @@ struct YT_WIDGETUTILITY_API FYT_ConfirmationConfig
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "YT Helpers|Confirmation")
     TArray<FYT_ConfirmationOption> Options;
 
-    /** Title text displayed at the top of the dialog. */
     UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "YT Helpers|Confirmation")
     FText Title;
 };

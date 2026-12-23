@@ -5,11 +5,7 @@
 
 #include "YT_SettingsContainer.generated.h"
 
-/**
- * Container widget for a group of setting widgets.
- * Walks its own widget tree and applies every UYT_SettingWidgetBase found within it.
- * Activatable so CommonUI/CommonInput route initial gamepad/keyboard focus to the first setting control.
- */
+/** Applies every UYT_SettingWidgetBase in its tree. Activatable, so the first control gets focus. */
 UCLASS(Blueprintable, BlueprintType)
 class YT_WIDGETUTILITY_API UYT_SettingsContainer : public UCommonActivatableWidget
 {

@@ -18,7 +18,6 @@ class YT_WIDGETUTILITY_API UMessageQueueManager : public UObject
 // Core //
 //////////
 public:
-	/** Constructor */
 	UMessageQueueManager();
 
 /////////////
@@ -45,11 +44,9 @@ public:
 // Accessors //
 ///////////////
 public:
-	/** Returns the messages currently in focus */
 	UFUNCTION(BlueprintCallable, Category = "Message Queue")
 	TArray<FMessageQueueMessage> GetInFocusMessages() const;
 
-	/** Returns the messages in the queue */
 	UFUNCTION(BlueprintCallable, Category = "Message Queue")
 	TArray<FMessageQueueMessage> GetMessageQueue() const;
 
@@ -65,7 +62,6 @@ public:
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Message Queue")
 	float NextMessageDelay;
 
-	/** Maximum number of messages that can be in focus at the same time */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Message Queue")
 	int32 MaxMessagesInFocus;
 
@@ -73,15 +69,12 @@ public:
 // Runtime //
 /////////////
 private:
-	/** Queue of pending messages */
 	UPROPERTY(VisibleAnywhere, Category = "Message Queue")
 	TArray<FMessageQueueMessage> MessageQueue;
 
-	/** Messages currently in focus */
 	UPROPERTY(VisibleAnywhere, Category = "Message Queue")
 	TArray<FMessageQueueMessage> InFocusMessages;
 
-	/** Timer handles for each message in focus */
 	UPROPERTY(VisibleAnywhere, Category = "Message Queue")
 	TMap<FMessageQueueMessage, FTimerHandle> MessageFocusTimers;
 
@@ -89,11 +82,9 @@ private:
 // Events and Delegates //
 //////////////////////////
 public:
-	/** Event fired when a message comes into focus */
 	UPROPERTY(BlueprintAssignable, Category = "Message Queue")
 	FMessageFocusEvent OnMessageInFocus;
 
-	/** Event fired when a message goes out of focus */
 	UPROPERTY(BlueprintAssignable, Category = "Message Queue")
 	FMessageFocusEvent OnMessageOutFocus;
 };

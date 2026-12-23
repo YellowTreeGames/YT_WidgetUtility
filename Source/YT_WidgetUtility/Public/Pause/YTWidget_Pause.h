@@ -9,14 +9,7 @@ class UCommonActivatableWidgetSwitcher;
 class UYT_ButtonBase;
 class UYT_SettingsScreen;
 
-/**
- * Pause menu widget for YT_WidgetUtility plugin.
- * Provides resume / exit-to-menu / exit-to-desktop, all optionally bound so a console
- * project can omit the desktop-only button.
- * Activatable so CommonUI/CommonInput route gamepad focus and back-action to it. bIsBackHandler
- * defaults on so a gamepad Back action resumes play the same way the Resume button does. When
- * the Settings sub-screen is open it is the topmost back-handler and takes the action first.
- */
+/** Activatable pause menu with optional buttons. Back resumes unless a sub-screen is open. */
 UCLASS(BlueprintType, Blueprintable)
 class YT_WIDGETUTILITY_API UYTWidget_Pause : public UCommonActivatableWidget
 {
@@ -37,36 +30,27 @@ protected:
 // Pause //
 ///////////
 public:
-	/** Event triggered when Resume is requested from the pause menu */
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE(FOnResumeRequested);
 
-	/** BlueprintAssignable event for Resume Requested */
 	UPROPERTY(BlueprintAssignable, Category = "Pause|Events")
 	FOnResumeRequested OnResumeRequested;
 
-	/** Event triggered when Exit to Menu is requested from the pause menu */
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE(FOnExitToMenuRequested);
 
-	/** BlueprintAssignable event for Exit To Menu Requested */
 	UPROPERTY(BlueprintAssignable, Category = "Pause|Events")
 	FOnExitToMenuRequested OnExitToMenuRequested;
 
-	/** Event triggered when Exit Desktop is requested from the pause menu */
 	DECLARE_DYNAMIC_MULTICAST_DELEGATE(FOnExitDesktopRequested);
 
-	/** BlueprintAssignable event for Exit Desktop Requested */
 	UPROPERTY(BlueprintAssignable, Category = "Pause|Events")
 	FOnExitDesktopRequested OnExitDesktopRequested;
 
-	/** Request resuming play from the pause menu */
 	UFUNCTION(BlueprintCallable, Category = "Pause")
 	void RequestResume();
 
-	/** Request exiting to the main menu from the pause menu */
 	UFUNCTION(BlueprintCallable, Category = "Pause")
 	void RequestExitToMenu();
 
-	/** Request exiting to desktop from the pause menu */
 	UFUNCTION(BlueprintCallable, Category = "Pause")
 	void RequestExitDesktop();
 
@@ -83,7 +67,7 @@ protected:
 	UPROPERTY(BlueprintReadOnly, Category = "Pause", meta = (BindWidgetOptional))
 	TObjectPtr<UYT_ButtonBase> ExitDesktopButton;
 
-	/** Optional switcher hosting a pushed sub-screen (e.g. Settings) over this menu's own buttons. Index 0 is this menu's base content. */
+	/** Hosts sub-screens such as Settings. Index 0 is the menu itself. */
 	UPROPERTY(BlueprintReadOnly, Category = "Pause", meta = (BindWidgetOptional))
 	TObjectPtr<UCommonActivatableWidgetSwitcher> ScreenSwitcher;
 

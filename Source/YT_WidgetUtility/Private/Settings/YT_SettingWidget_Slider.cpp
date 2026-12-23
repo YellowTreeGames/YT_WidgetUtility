@@ -70,7 +70,6 @@ void UYT_SettingWidget_Slider::OnSliderValueChanged(float NewValue)
 		UE_LOG(LogYT_WidgetUtility_Settings, Verbose, TEXT("%s slider value changed to %f."), *GetName(), SteppedValue);
 		NumericDef->SetPendingValue(SteppedValue);
 
-		// If we snapped to a step, update the slider position and text
 		if (SteppedValue != NewValue)
 		{
 			UpdateWidgetVisuals();

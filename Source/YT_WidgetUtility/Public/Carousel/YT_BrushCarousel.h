@@ -14,13 +14,7 @@ class UTextBlock;
 
 DECLARE_DYNAMIC_MULTICAST_DELEGATE_OneParam(FYT_OnCarouselIndexChanged, int32, NewIndex);
 
-/**
- * Generic image carousel: holds a list of Slate brushes and displays one at a time,
- * with next/previous navigation that wraps around at the ends. Knows nothing about what
- * the brushes depict — callers supply brushes through SetSlides and observe the active
- * slide through OnIndexChanged. Meant to be subclassed by a WBP that binds DisplayImage
- * and, optionally, the navigation buttons and index label.
- */
+/** Displays one of a list of brushes, with wrapping next and previous navigation. */
 UCLASS(Abstract, Blueprintable)
 class YT_WIDGETUTILITY_API UYT_BrushCarousel : public UUserWidget
 {
@@ -51,7 +45,6 @@ public:
 	UFUNCTION(BlueprintPure, Category = "Carousel")
 	int32 GetIndex() const { return CurrentIndex; }
 
-	/** Returns the number of slides currently held. */
 	UFUNCTION(BlueprintPure, Category = "Carousel")
 	int32 GetSlideCount() const { return Slides.Num(); }
 
@@ -76,11 +69,9 @@ public:
 	void SetSlides(const TArray<FSlateBrush>& InSlides);
 
 protected:
-	/** Bound to NextButton's OnClicked. Forwards to Next. */
 	UFUNCTION()
 	void HandleNextClicked();
 
-	/** Bound to PrevButton's OnClicked. Forwards to Previous. */
 	UFUNCTION()
 	void HandlePrevClicked();
 
@@ -114,6 +105,5 @@ private:
 	/** Index of the slide currently displayed. */
 	int32 CurrentIndex;
 
-	/** Brushes to cycle through, one per slide. */
 	TArray<FSlateBrush> Slides;
 };

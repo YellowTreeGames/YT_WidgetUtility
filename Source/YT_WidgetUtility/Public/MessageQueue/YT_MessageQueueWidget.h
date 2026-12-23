@@ -28,15 +28,12 @@ protected:
 // Methods //
 /////////////
 public:
-	/** Handle when a message comes into focus */
 	UFUNCTION()
 	void HandleMessageInFocus(const FMessageQueueMessage& Message);
 
-	/** Handle when a message goes out of focus */
 	UFUNCTION()
 	void HandleMessageOutFocus(const FMessageQueueMessage& Message);
 
-	/** Bind events to the message queue manager */
 	UFUNCTION()
 	void BindManagerEvents();
 
@@ -48,7 +45,6 @@ public:
 // Components //
 ////////////////
 public:
-	/** Container panel for message widgets */
 	UPROPERTY(meta = (BindWidget))
 	UPanelWidget* MessageContainer;
 
@@ -56,11 +52,9 @@ public:
 // Attributes //
 ////////////////
 public:
-	/** The widget class to use for individual messages */
 	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "Message Queue")
 	TSubclassOf<UYT_MessageQueueMessageWidget> MessageWidgetClass;
 
-	/** The message queue manager to bind events to */
 	UPROPERTY(BlueprintReadWrite, Category = "Message Queue")
 	UMessageQueueManager* MessageQueueManager;
 

@@ -16,14 +16,12 @@ class YT_WIDGETUTILITY_API UYT_MessageQueueMessageWidget : public UUserWidget
 // Core //
 //////////
 public:
-	/** Constructor */
 	UYT_MessageQueueMessageWidget(const FObjectInitializer& ObjectInitializer);
 
 ////////////////
 // Attributes //
 ////////////////
 public:
-	/** The message details for this widget */
 	UPROPERTY(BlueprintReadWrite, meta = (ExposeOnSpawn), Category = "Message Queue")
 	FMessageQueueMessage MessageDetails;
 };

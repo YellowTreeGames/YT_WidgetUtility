@@ -50,7 +50,6 @@ void UYT_SettingWidgetBase::UpdateDisplayName()
 
 void UYT_SettingWidgetBase::UpdateWidgetVisuals_Implementation()
 {
-	// Base implementation does nothing
 }
 
 void UYT_SettingWidgetBase::OnSettingPendingChanged(FGameplayTag SettingTag)

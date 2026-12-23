@@ -7,12 +7,7 @@
 
 class UTextBlock;
 
-/**
- * Base CommonUI button for YT_WidgetUtility plugin
- * Subclass in Blueprint to build the visual tree (background, optional ButtonLabel text block)
- * and assign a UCommonButtonStyle to Style. Reuse the same class/subclass across buttons rather
- * than authoring styling per instance.
- */
+/** Button base. Style it in a Blueprint subclass and reuse that subclass across buttons. */
 UCLASS()
 class YT_WIDGETUTILITY_API UYT_ButtonBase : public UCommonButtonBase
 {
@@ -39,7 +34,7 @@ protected:
 // Attributes //
 ////////////////
 public:
-	/** Text shown on the button label. Applied automatically on construct, including in the UMG designer preview. Change at runtime via SetButtonText, not by setting this directly, so ButtonLabel stays in sync. */
+	/** Change at runtime through SetButtonText, so ButtonLabel stays in sync. */
 	UPROPERTY(EditAnywhere, BlueprintReadOnly, Category = "Button")
 	FText ButtonText;
 

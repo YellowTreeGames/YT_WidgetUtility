@@ -9,13 +9,7 @@
 
 #include "YT_ConfirmationWidget.generated.h"
 
-/**
- * Optional convenience base for confirmation dialogs. Implements IYT_ConfirmationMenuInterface
- * and manages receiver notification and self-removal after a choice is made.
- *
- * Projects that have their own base widget class should implement IYT_ConfirmationMenuInterface
- * directly on that class instead of inheriting from this one.
- */
+/** Optional base implementing IYT_ConfirmationMenuInterface. Removes itself after a choice. */
 UCLASS(Abstract)
 class YT_WIDGETUTILITY_API UYT_ConfirmationWidget : public UUserWidget, public IYT_ConfirmationMenuInterface
 {
@@ -57,7 +51,6 @@ private:
     UPROPERTY()
     FName ActiveContextToken;
 
-    /** Object notified when a choice is made. */
     UPROPERTY()
     TScriptInterface<IYT_ConfirmationReceiverInterface> ActiveReceiver;
 };
